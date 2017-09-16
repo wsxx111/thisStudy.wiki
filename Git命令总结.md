@@ -71,6 +71,18 @@ git merge test     把test分支合并到当前分支 （合并前记得切换�
 git merge -no-ff -m '提交合并'
 git rebase master   衍生
 
+### 区别
+
+git diff   当前工作区 与 暂存区 比较  显示add之后的变化
+
+git diff  --cached
+或者 git diff --staged  
+是比较的暂存区与库存head的 ，显示的是如果要commit后，提交的新变化
+
+git diff  head 显示的是当前改变 与库存head的变化，包括 add的和add之后的改变 的汇总
+
+
+
 ### 更新推送等
 
 git clone https://github.com/wsxx111/thisStudy.git
@@ -122,9 +134,6 @@ git push origin v1.0推送?一个本地标签
 git push origin --tags?一次性推送全部尚未推送到远程的本地标签
 
 
-git diff   当前工作区 与 cache比较  显示add之后的变化
-git diff --cached或者 --staged  cache与head ，显示的是如果要commit后，提交的新变化
-git diff  head 显示的是当前改变 与head的变化，包括 add的和add之后的改变 的汇总
 
 
 
