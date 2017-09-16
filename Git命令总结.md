@@ -105,8 +105,10 @@ git fetch origin  master   拉取远端到本地，并与本地的东西合并
 git pull  origin  master   拉取远端到本地，不合并
 
 
+git push -u origin dev       把当前的分支与远段的dev分支关联，一般用于首次推送
 
-git push --set-upstream origin dev  把当前的分支与远段的dev分支关联，一般用于首次推送，
+或者
+git push --set-upstream origin dev    这个也可以
 之后的推送就可以使用 git push 就行了，同时更新的时候也可以git pull 或者 git fetch 就行了，因为已经关联了。
 
 git push  origin  dev       通用的推送，把当前分支推送到远端的dev分支
