@@ -14,14 +14,6 @@ git commit -m '新提交'          从暂存区到提交到库存
 git commit -am'新提交'         直接略add过暂存区，提交到库存  （书上不怎么推荐）
 
 
-### 查看
-git remote   查看远端仓库名
-
-git remote -v  查看远端仓库名
-
-git remote show origin 查看本地和远端分支信息
-
-
 ### 日志
 
 git  log             查看日志
@@ -46,9 +38,6 @@ git branch -a        查看本地和远程分支
 git branch dev    新建未存在的分支dev
 
 git branch -d test         删除分支test
-
-git branch -D test     当上面提示：分支有没有合并到当前分支的内容，没法删除时
-就需要强制删除了，这个就是强制删除
 
 git push --delete origin  test   删除远端分支test
 
@@ -89,15 +78,13 @@ git reset --hard
 
 git merge test     把test分支合并到当前分支 （合并前记得切换好分支）
 git merge -no-ff -m '提交合并'
-git rebase master   衍合
-
+git rebase master   衍生
 
 ### 区别
 
 git diff   当前工作区 与 暂存区 比较  显示add之后的变化
 
 git diff  --cached
-
 或者 git diff --staged  
 是比较的暂存区与库存head的 ，显示的是如果要commit后，提交的新变化
 
@@ -113,15 +100,13 @@ git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远
 
 
 
-git pull origin  master   拉取远端到本地，并与本地的东西合并
+git fetch origin  master   拉取远端到本地，并与本地的东西合并
 
-git fetch  origin  master   拉取远端到本地，不合并
+git pull  origin  master   拉取远端到本地，不合并
 
 
-git push -u origin dev       把当前的分支与远段的dev分支关联，一般用于首次推送
 
-或者
-git push --set-upstream origin dev    这个也可以
+git push --set-upstream origin dev  把当前的分支与远段的dev分支关联，一般用于首次推送，
 之后的推送就可以使用 git push 就行了，同时更新的时候也可以git pull 或者 git fetch 就行了，因为已经关联了。
 
 git push  origin  dev       通用的推送，把当前分支推送到远端的dev分支
