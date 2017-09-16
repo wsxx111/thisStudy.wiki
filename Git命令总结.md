@@ -99,7 +99,9 @@ git reset --hard
 ### 合并
 
 git merge test     把test分支合并到当前分支 （合并前记得切换好分支）
+
 git merge -no-ff -m '提交合并'
+
 git rebase master   衍合
 
 
