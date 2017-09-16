@@ -2,6 +2,7 @@
 git init                    git 初始化
 
 git status                  查看跟踪状态
+
 git status -s              （喜爱简介版本）
 
 git add readme.txt          添加到暂存区
