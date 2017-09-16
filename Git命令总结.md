@@ -1,3 +1,4 @@
+## **常用**
 git init                    git 初始化
 
 git status                  查看跟踪状态
@@ -6,7 +7,8 @@ git add readme.txt          添加到暂存区
 
 git commit -m '新提交'      从暂存区到提交到库存
 
-git  log     git log -3     查看日志 （分支下的记录，不是所有的）
+git  log   
+git log -3     查看日志 （分支下的记录，不是所有的）
    
 git reset --hard       撤销修改 到未修改的干净状态
 
