@@ -1,0 +1,93 @@
+git init                    git 初始化
+
+git status                  查看跟踪状态
+
+git add readme.txt          添加到暂存区
+
+git commit -m '新提交'      从暂存区到提交到库存
+
+git  log     git log -3     查看日志 （分支下的记录，不是所有的）
+   
+git reset --hard       撤销修改 到未修改的干净状态
+
+git reset --hard  head  与上面一样(对未add命令的和已add未commit的撤销到未add的未修改干净状态)
+
+git reset --hard 34csdds     撤销到某个版本
+
+git reset --hard  head^      撤销到未修改的干净状态的上一个提交版本
+
+git reset --hard  head^^     撤销到未修改的干净状态的上两个提交版本
+git checkout --   readme.txt （对未add但修改了，撤销到未修改，对已经add又修改了，撤销到未修改已add状态）
+
+git  branch
+git branch m 新建未存在的分支m
+git checkout s 切换到已存在的分支s上
+git checkout -b k 新建并切换到k分支上
+git branch -d t 删除分支b
+
+
+git merge test
+git merge -no-ff -m '提交合并'
+git rebase master
+
+git clone http://djskd.git
+git push origin master
+git pull
+
+git stash
+git stashlist
+git stash apply
+git stash pop
+
+小tip：
+git merge test
+如果有冲突，想撤销就
+git reset --hard或者 git reset --hard head 就能还原到未合并前
+
+git  log --pretty=oneline -4
+git reset --hard  head~3
+git reflog
+git reset HEAD readme.txt
+git rm test.txt
+
+git  remote 列出远端的所有分支
+git remote -v  列出远端的地址
+
+git branch -D feature-vulcan  丢弃?一个没有被合并过的分
+git merge --no-ff -m "merged bug fix 101" issue-101
+
+git  remote add origin git@github.com:michaelliao/learngit.git
+git  remote rm   dd
+git  remote show origin
+
+
+git push -u origin master  第一次推送master分?支的所有内容
+git push origin dev
+
+git checkout -b dev origin/dev  创建远程origin的dev分?支到本地
+
+git  fetch origin
+
+git branch --set-upstream dev origin/dev没有指定本地dev分?支与远程origin/dev分?支的链接
+git pull
+
+git tag v1.0
+git tag
+git show v0.9
+git tag -d v0.1删除?一个本地标签
+git push origin v1.0推送?一个本地标签
+git push origin --tags?一次性推送全部尚未推送到远程的本地标签
+
+
+git diff   当前工作区 与 cache比较  显示add之后的变化
+git diff --cached或者 --staged  cache与head ，显示的是如果要commit后，提交的新变化
+git diff  head 显示的是当前改变 与head的变化，包括 add的和add之后的改变 的汇总
+
+git reset    （=   git reset --soft） 
+或者git reset head  把add暂存区里面的给撤回到未add的工作区中，注意，只是改变状态，没有改变文件里面的内容，而chekout --改变的是内容，这个等同于 git reset --soft
+
+git reset --hard 
+
+或者git reset --hard head   这个是回复到未修改的工作区，即未add的工作区中，和上面 git reset 还是不一样的，git reset 默认是git reset --soft
+
+
