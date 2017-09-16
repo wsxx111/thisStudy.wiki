@@ -35,13 +35,16 @@ git branch -r        查看远程分支
 
 git branch -a        查看本地和远程分支
 
-git branch m 新建未存在的分支m
+git branch dev    新建未存在的分支dev
 
-git branch -d t 删除分支b
+git branch -d test         删除分支test
 
-git checkout s 切换到已存在的分支s上
+git push --delete origin  test   删除远端分支test
 
-git checkout -b k 新建并切换到k分支上
+
+git checkout test         切换到已存在的分支test上
+
+git checkout -b test       新建并切换test分支上
 
 
 ### 撤销
