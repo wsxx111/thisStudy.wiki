@@ -85,6 +85,7 @@ git rebase master   衍生
 git diff   当前工作区 与 暂存区 比较  显示add之后的变化
 
 git diff  --cached
+
 或者 git diff --staged  
 是比较的暂存区与库存head的 ，显示的是如果要commit后，提交的新变化
 
@@ -100,9 +101,9 @@ git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远
 
 
 
-git fetch origin  master   拉取远端到本地，并与本地的东西合并
+git pull origin  master   拉取远端到本地，并与本地的东西合并
 
-git pull  origin  master   拉取远端到本地，不合并
+git fetch  origin  master   拉取远端到本地，不合并
 
 
 git push -u origin dev       把当前的分支与远段的dev分支关联，一般用于首次推送
