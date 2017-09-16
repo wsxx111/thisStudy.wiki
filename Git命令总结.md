@@ -58,7 +58,11 @@ git push --delete origin  test   删除远端分支test
 
 git checkout test         切换到已存在的分支test上
 
-git checkout -b test       新建并切换test分支上
+git checkout -b test       新建并切换test分支上，基于本地创建分支
+
+git checkout -b dev origin/dev  基于远程分支创建本地分支
+
+注意不能这么写 git checkout -b develop origin develop
 
 
 ### 撤销
