@@ -1,8 +1,6 @@
 ## **常用**
 git init                    git 初始化
 
-***
-
 git status                  查看跟踪状态
 git status -s              （喜爱简介版本）
 
@@ -11,6 +9,9 @@ git add readme.txt          添加到暂存区
 git commit -m '新提交'          从暂存区到提交到库存
 
 git commit -am'新提交'         直接略add过暂存区，提交到库存  （书上不怎么推荐）
+
+
+### 日志
 
 git  log             查看日志
 
@@ -21,6 +22,9 @@ git log -s -2         （简单版）
 git log  --graph      左边有分支图
 
 git log  --pretty=oneline    版本号一目了然
+
+
+### 分支
 
 git  branch          查看分支
 git branch -r        查看远程分支
@@ -33,6 +37,10 @@ git checkout s 切换到已存在的分支s上
 
 git checkout -b k 新建并切换到k分支上
 
+
+### 撤销
+
+
 git reset --hard       撤销修改 到未修改的干净状态
 
 git reset --hard  head  与上面一样(对未add命令的和已add未commit的撤销到未add的未修改干净状态)
@@ -43,9 +51,22 @@ git reset --hard  head^      撤销到未修改的干净状态的上一个提交
 
 git reset --hard  head^^     撤销到未修改的干净状态的上两个提交版本
 
+git reset --hard  head~4      撤销到未修改的干净状态的上四个提交版本
+
 git checkout --   readme.txt （对未add但修改了，撤销到未修改，对已经add又修改了，撤销到未修改已add状态）
 
 去掉 -- 也是一样的（git  checkout  readme.txt），但建议带着 避免与切换分支产生分歧就不好了
+
+git reset    （等于   git reset --soft） 
+或者git reset head  把add暂存区里面的给撤回到未add的工作区中，注意，只是改变状态，没有改变文件里面的内容，而chekout --改变的是内容，不涉及状态
+
+git reset --hard 
+
+或者git reset --hard head   这个是回复到未修改的工作区，即未add的工作区中，和上面 git reset 还是不一样的，git reset 默认是git reset --soft
+
+
+
+
 
 
 git merge test
@@ -61,13 +82,13 @@ git stashlist
 git stash apply
 git stash pop
 
-小tip：
+
 git merge test
 如果有冲突，想撤销就
 git reset --hard或者 git reset --hard head 就能还原到未合并前
 
 git  log --pretty=oneline -4
-git reset --hard  head~3
+
 git reflog
 git reset HEAD readme.txt
 git rm test.txt
@@ -105,11 +126,6 @@ git diff   当前工作区 与 cache比较  显示add之后的变化
 git diff --cached或者 --staged  cache与head ，显示的是如果要commit后，提交的新变化
 git diff  head 显示的是当前改变 与head的变化，包括 add的和add之后的改变 的汇总
 
-git reset    （=   git reset --soft） 
-或者git reset head  把add暂存区里面的给撤回到未add的工作区中，注意，只是改变状态，没有改变文件里面的内容，而chekout --改变的是内容，这个等同于 git reset --soft
 
-git reset --hard 
-
-或者git reset --hard head   这个是回复到未修改的工作区，即未add的工作区中，和上面 git reset 还是不一样的，git reset 默认是git reset --soft
 
 
