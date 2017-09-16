@@ -91,6 +91,7 @@ git diff  head 显示的是当前改变 与库存head的变化，包括 add的�
 
 ### 关联、拉取、推送
 git clone https://github.com/wsxx111/thisStudy.git   从远端拉下来（从远端到本地的一种关联）
+
 git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远端的仓库关联 
 注意地址要对，可以在github先建一个GGG仓库  （从本地到远端的一种关联）
 
