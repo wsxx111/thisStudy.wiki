@@ -1,6 +1,8 @@
 ## **常用**
 git init                    git 初始化
 
+git clone https://github.com/wsxx111/thisStudy.git   从远端拉下来
+ 
 git status                  查看跟踪状态
 
 git status -s              （喜爱简介版本）
@@ -87,10 +89,13 @@ git diff  head 显示的是当前改变 与库存head的变化，包括 add的�
 
 
 
-### 更新推送等
+### 拉取、更新、推送
 
-git clone https://github.com/wsxx111/thisStudy.git
-git push origin master
+git push --set-upstream origin dev  把当前的分支与远段的dev分支关联，一般用于首次推送，
+之后的推送就可以使用 git push 就行了，同时更新的时候也可以git pull 就行了，因为已经关联了。
+
+git push origin dev 通用的推送，把当前分支推送到远端的dev分支
+
 git pull  origin master
 
 git stash
