@@ -159,11 +159,7 @@ git merge test
 git reset --hard或者 git reset --hard head 就能还原到未合并前
 
 
-
-
-git rm test.txt
-
-
+git rm  test.txt
 
 git merge --no-ff -m "merged bug fix 101" issue-101
 
@@ -173,15 +169,13 @@ git  remote rm   origin 删除远程仓库
 git remote  add   origin git@github.com:wsxx111/GGG.git
 
 
-git checkout -b dev origin/dev  创建远程origin的dev分支到本地
-
 
 git tag v1.0
 git tag
 git show v0.9
-git tag -d v0.1删除?一个本地标签
-git push origin v1.0推送?一个本地标签
-git push origin --tags?一次性推送全部尚未推送到远程的本地标签
+git tag -d v0.1   删除一个本地标签
+git push origin v1.0   推送一个本地标签
+git push origin --tags    一次性推送全部尚未推送到远程的本地标签
 
 
 
