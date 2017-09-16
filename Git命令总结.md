@@ -29,6 +29,7 @@ git log  --pretty=oneline    版本号一目了然
 
 git  branch          查看本地分支
 git branch -r        查看远程分支
+
 git branch -a        查看本地和远程分支
 
 git branch m 新建未存在的分支m
