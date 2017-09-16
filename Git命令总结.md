@@ -1,6 +1,8 @@
 ## **常用**
 git init                    git 初始化
 
+***
+
 git status                  查看跟踪状态
 git status -s              （喜爱简介版本）
 
@@ -11,9 +13,13 @@ git commit -m '新提交'          从暂存区到提交到库存
 git commit -am'新提交'         直接略add过暂存区，提交到库存  （书上不怎么推荐）
 
 git  log             查看日志
+
 git log -3           查看前3条日志 （分支下的记录，不是所有的）
+
 git log -s -2         （简单版）
+
 git log  --graph      左边有分支图
+
 git log  --pretty=oneline    版本号一目了然
 
 git  branch          查看分支
