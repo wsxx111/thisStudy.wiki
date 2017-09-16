@@ -39,6 +39,9 @@ git branch dev    新建未存在的分支dev
 
 git branch -d test         删除分支test
 
+git branch -D test     当上面提示：分支有没有合并到当前分支的内容，没法删除时
+就需要强制删除了，这个就是强制删除
+
 git push --delete origin  test   删除远端分支test
 
 
@@ -78,7 +81,8 @@ git reset --hard
 
 git merge test     把test分支合并到当前分支 （合并前记得切换好分支）
 git merge -no-ff -m '提交合并'
-git rebase master   衍生
+git rebase master   衍合
+
 
 ### 区别
 
