@@ -96,8 +96,10 @@ git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远
 注意地址要对，可以在github先建一个GGG仓库  （从本地到远端的一种关联）
 
 
+
 git fetch origin  master   拉取远端到本地，并与本地的东西合并
 git pull  origin  master   拉取远端到本地，不合并
+
 
 
 git push --set-upstream origin dev  把当前的分支与远段的dev分支关联，一般用于首次推送，
