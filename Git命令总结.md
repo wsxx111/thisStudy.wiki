@@ -14,6 +14,14 @@ git commit -m '新提交'          从暂存区到提交到库存
 git commit -am'新提交'         直接略add过暂存区，提交到库存  （书上不怎么推荐）
 
 
+### 查看
+git remote   查看远端仓库名
+
+git remote -v  查看远端仓库名
+
+git remote show origin 查看本地和远端分支信息
+
+
 ### 日志
 
 git  log             查看日志
