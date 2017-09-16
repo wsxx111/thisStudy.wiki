@@ -98,6 +98,7 @@ git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远
 
 
 git fetch origin  master   拉取远端到本地，并与本地的东西合并
+
 git pull  origin  master   拉取远端到本地，不合并
 
 
