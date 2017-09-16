@@ -54,10 +54,9 @@ git reset --hard  head^^     撤销到未修改的干净状态的上两个提交
 git reset --hard  head~4      撤销到未修改的干净状态的上四个提交版本
 
 git checkout --   readme.txt （对未add但修改了，撤销到未修改，对已经add又修改了，撤销到未修改已add状态）
-
 去掉 -- 也是一样的（git  checkout  readme.txt），但建议带着 避免与切换分支产生分歧就不好了
 
-git reset    （等于   git reset --soft） 
+git reset  （等于   git reset --soft）
 或者git reset head  把add暂存区里面的给撤回到未add的工作区中，注意，只是改变状态，没有改变文件里面的内容，而chekout --改变的是内容，不涉及状态
 
 git reset --hard 
@@ -66,16 +65,17 @@ git reset --hard
 
 
 
+### 合并
 
-
-
-git merge test
+git merge test     把test分支合并到当前分支 （合并前记得切换好分支）
 git merge -no-ff -m '提交合并'
-git rebase master
+git rebase master   衍生
 
-git clone http://djskd.git
+### 更新推送等
+
+git clone https://github.com/wsxx111/thisStudy.git
 git push origin master
-git pull
+git pull  origin master
 
 git stash
 git stashlist
