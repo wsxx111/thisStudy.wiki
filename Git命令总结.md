@@ -110,9 +110,10 @@ git push  origin  dev       通用的推送，把当前分支推送到远端的d
 
 
 也可以 
+
 git branch --set-upstream  dev  origin/dev   实现本地和远端的分支关联
 
-
+### 其他
 
 git stash
 git stashlist
