@@ -34,6 +34,9 @@ git log  --graph      左边有分支图
 
 git log  --pretty=oneline    版本号一目了然
 
+git reflog    可以查看所有分支的所有操作记录(包括(包括commit和reset的操作)
+
+,包括已经被删除的commit记录，git log则不能察看已经删除了的commit记录
 
 ### 分支
 
@@ -79,9 +82,13 @@ git checkout --   readme.txt （对未add但修改了，撤销到未修改，对
 git reset  （等于   git reset --soft）
 或者git reset head  把add暂存区里面的给撤回到未add的工作区中，注意，只是改变状态，没有改变文件里面的内容，而chekout --改变的是内容，不涉及状态
 
+git reset HEAD readme.txt  撤销某文件，但不能硬撤销某文件，只能软撤销
+
+
 git reset --hard 
 
 或者git reset --hard head   这个是回复到未修改的工作区，即未add的工作区中，和上面 git reset 还是不一样的，git reset 默认是git reset --soft
+
 
 
 
@@ -134,18 +141,22 @@ git branch --set-upstream  dev  origin/dev   实现本地和远端的分支关�
 ### 其他
 
 git stash
+
 git stashlist
+
 git stash apply
+
 git stash pop
 
 
 git merge test
 如果有冲突，想撤销就
+
 git reset --hard或者 git reset --hard head 就能还原到未合并前
 
 
-git reflog
-git reset HEAD readme.txt
+
+
 git rm test.txt
 
 
