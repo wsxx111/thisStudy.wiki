@@ -89,14 +89,23 @@ git diff  head 显示的是当前改变 与库存head的变化，包括 add的�
 
 
 
-### 拉取、更新、推送
+### 关联、拉取、推送
+git clone https://github.com/wsxx111/thisStudy.git   从远端拉下来（从远端到本地的一种关联）
+git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远端的仓库关联 
+注意地址要对，可以在github先建一个GGG仓库  （从本地到远端的一种关联）
+
+
+git fetch origin  master   拉取远端到本地，并与本地的东西合并
+git pull  origin  master   拉取远端到本地，不合并
+
 
 git push --set-upstream origin dev  把当前的分支与远段的dev分支关联，一般用于首次推送，
-之后的推送就可以使用 git push 就行了，同时更新的时候也可以git pull 就行了，因为已经关联了。
+之后的推送就可以使用 git push 就行了，同时更新的时候也可以git pull 或者 git fetch 就行了，因为已经关联了。
 
-git push origin dev 通用的推送，把当前分支推送到远端的dev分支
+git push  origin  dev       通用的推送，把当前分支推送到远端的dev分支
 
-git pull  origin master
+
+
 
 git stash
 git stashlist
