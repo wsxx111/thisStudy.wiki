@@ -109,6 +109,9 @@ git push --set-upstream origin dev  把当前的分支与远段的dev分支关�
 git push  origin  dev       通用的推送，把当前分支推送到远端的dev分支
 
 
+也可以 
+git branch --set-upstream  dev  origin/dev   实现本地和远端的分支关联
+
 
 
 git stash
