@@ -118,13 +118,14 @@ git diff  head 显示的是当前改变 与库存head的变化，包括 add的�
 
 
 
-### 关联、拉取、推送
+### 关联
 git clone https://github.com/wsxx111/thisStudy.git   从远端拉下来（从远端到本地的一种关联）
 
 git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远端的仓库关联 
 注意地址要对，可以在github先建一个GGG仓库  （从本地到远端的一种关联）
 
 
+### 拉取
 git fetch    这将更新git remote 中所有的远程仓库 所包含分支的最新提交id, 将其记录到.git/FETCH_HEAD文件中，不包括文件
 
 git fetch origin  这将名称为origin 的远程仓库上的所有branch的最新提交id，将其记录。 
@@ -148,6 +149,7 @@ git merge origin master
 pull即 首先，基于本地的FETCH_HEAD记录，比对本地的FETCH_HEAD记录与远程仓库的版本号，然后git fetch 获得当前指向的远程分支的后续版本的数据，然后再利用git merge将其与本地的当前分支合并。
 
 
+### 推送
 
 git push -u origin dev       把当前的分支与远段的dev分支关联，一般用于首次推送
 
