@@ -145,6 +145,7 @@ git merge origin master
 
 这两步就是 git pull  origin  master 的操作
 
+pull即 首先，基于本地的FETCH_HEAD记录，比对本地的FETCH_HEAD记录与远程仓库的版本号，然后git fetch 获得当前指向的远程分支的后续版本的数据，然后再利用git merge将其与本地的当前分支合并。
 
 
 
