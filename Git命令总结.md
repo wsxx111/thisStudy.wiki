@@ -123,7 +123,34 @@ git merge --abort 该命令仅仅在合并后导致冲突时才使用。git merg
 git merge dev --squash 当一个合并发生时，从当前分支和对方分支的共同祖先节点之后的对方分支节点，一直到对方分支的顶部节点将会压缩在一起，使用者可以经过审视后进行提交，产生一个新的节点。
 
 
-git rebase master   衍合
+在看到冲突以后，你可以选择以下两种方式：
+
+
+    决定不合并。这时，唯一要做的就是重置index到HEAD节点。git merge --abort用于这种情况。
+
+
+    解决冲突。Git会标记冲突的地方，解决完冲突的地方后使用git add加入到index中，然后使用git commit产生合并节点。
+
+
+    你可以用以下工具来解决冲突:
+
+
+    使用合并工具。git mergetool将会调用一个可视化的合并工具来处理冲突合并。
+
+
+    查看差异。git diff将会显示三路差异（三路合并中所采用的三路比较算法）。
+
+
+    查看每个分支的差异。git log --merge -p <path>将会显示HEAD版本和MERGE_HEAD版本的差异。
+
+
+    查看合并前的版本。git show :1:文件名显示共同祖先的版本，git show :2:文件名显示当前分支的HEAD版本，git show :3:文件名显示对方分支的MERGE_HEAD版本。
+
+
+###  衍合
+git rebase master   衍合 ，从当前分支和master的最近祖先开始到当前分支的所有提交节点合到master之后，就是换基
+
+[rebase介绍](http://gitbook.liuhui998.com/4_2.html)
 
 
 ### 区别
