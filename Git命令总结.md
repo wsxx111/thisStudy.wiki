@@ -148,7 +148,7 @@ git merge dev --squash 当一个合并发生时，从当前分支和对方分支
 
 
 ###  衍合
-git rebase master   衍合 ，从当前分支和master的最近祖先开始到当前分支的所有提交节点合到master之后，就是换基
+git rebase master   衍合 ，把 从当前分支和master的最近祖先开始到当前分支的  所有提交节点 合到master之后，就是换基
 
 [rebase介绍](http://gitbook.liuhui998.com/4_2.html)
 
