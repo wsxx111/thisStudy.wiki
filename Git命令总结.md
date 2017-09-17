@@ -107,7 +107,10 @@ git merge test     把test分支合并到当前分支 （合并前记得切换�
 
 git merge --ff test   和上面一样。 --ff是指fast-forward命令。当使用fast-forward模式进行合并时，将不会创造一个新的commit节点。默认情况下，git-merge采用fast-forward模式。当前分支合并到另一分支时，如果没有分歧解决，就会直接移动文件指针。这个过程叫做fast forward。
 
-例如，开发一直在master分支进行，但忽然有一个新的想法，于是新建了一个develop的分支，并在其上进行一系列提交，完成时，回到 master分支，此时，master分支在创建develop分支之后并未产生任何新的commit。此时的合并就叫fast forward。master在合并develop分支的时候并没有产生新的节点，如果是--no-ff 会生成一个节点，
+例如，开发一直在master分支进行，但忽然有一个新的想法，于是新建了一个develop的分支，并在其上进行一系列提交，完成时，回到 master分支，此时，master分支在创建develop分支之后并未产生任何新的commit。此时的合并就叫fast forward。master在合并develop分支的时候并没有产生新的节点，如果是--no-ff 会生成一个节点
+
+![--ff](http://upload-images.jianshu.io/upload_images/1226129-4d2c4e261540d9c1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 ![--no-ff](http://upload-images.jianshu.io/upload_images/1226129-d9fafdd84c77867a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
