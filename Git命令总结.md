@@ -105,7 +105,10 @@ git reset --hard
 
 git merge test     把test分支合并到当前分支 （合并前记得切换好分支）
 
-git merge -no-ff -m '提交合并'
+git merge -no-ff -m '提交合并'   
+
+git merge --abort 该命令仅仅在合并后导致冲突时才使用。git merge --abort将会抛弃合并过程并且尝试重建合并前的状态。但是，当合并开始时如果存在未commit的文件，git merge --abort在某些情况下将无法重现合并前的状态
+
 
 git rebase master   衍合
 
