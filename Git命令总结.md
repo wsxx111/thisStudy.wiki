@@ -125,10 +125,27 @@ git remote add origin  https://github.com/wsxx111/GGG.git  本地建立一个远
 注意地址要对，可以在github先建一个GGG仓库  （从本地到远端的一种关联）
 
 
+git fetch    这将更新git remote 中所有的远程仓库 所包含分支的最新提交id, 将其记录到.git/FETCH_HEAD文件中，不包括文件
 
-git pull origin  master   拉取远端到本地，并与本地的东西合并
+git fetch origin  这将名称为origin 的远程仓库上的所有branch的最新提交id，将其记录。 
+
+git fetch origin   dev         这将这将名称为origin的远程仓库上的分支dev
+
+
+
+git pull  origin  master   拉取远端到本地，并与本地的东西合并
+
+相当于执行了两步
 
 git fetch  origin  master   拉取远端到本地，不合并
+
+然后
+
+git merge origin master
+
+这两步就是 git pull  origin  master 的操作
+
+
 
 
 git push -u origin dev       把当前的分支与远段的dev分支关联，一般用于首次推送
